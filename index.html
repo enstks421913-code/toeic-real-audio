@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#132A22">
+<title>TOEIC REAL PICK · 3-SECOND CUT AUDIO</title>
+<style>
+  :root{
+    --green:#132A22; --green-2:#1B3A2F; --green-3:#0F231C; --green-4:#22473A;
+    --cream:#FAF6EC; --cream-2:#F1E8D2; --paper:#FFFDF7;
+    --gold:#D4B254; --gold-2:#EBD48E; --gold-deep:#A9872F;
+    --ink:#1C2A24; --muted:#5E6B63; --line:#DED3B8; --red:#C4473A;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;background:var(--green);color:var(--cream);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Pretendard","Noto Sans KR",Roboto,"Helvetica Neue",Arial,sans-serif}
+  body{min-height:100vh;min-height:100dvh;
+    background:
+      radial-gradient(900px 500px at 110% -10%, rgba(212,178,84,.16) 0%, rgba(212,178,84,0) 60%),
+      radial-gradient(700px 480px at -20% 110%, rgba(255,255,255,.06) 0%, rgba(255,255,255,0) 60%),
+      linear-gradient(160deg,#163026 0%,#132A22 45%,#0F231C 100%);
+    padding:18px 14px calc(30px + env(safe-area-inset-bottom));}
+  .wrap{max-width:500px;margin:0 auto}
+  .brand{display:flex;align-items:center;justify-content:center;gap:8px;margin:4px 0 12px}
+  .pill{display:inline-flex;align-items:center;gap:8px;background:rgba(212,178,84,.12);
+    color:var(--gold-2);border:1px solid rgba(212,178,84,.45);padding:7px 14px;border-radius:999px;
+    font-size:12.5px;font-weight:800;letter-spacing:.06em}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);display:inline-block}
+  .card{background:var(--cream);color:var(--ink);border-radius:22px;padding:20px 18px 18px;
+    box-shadow:0 24px 60px rgba(0,0,0,.38); position:relative; overflow:hidden}
+  .card:before{content:"";position:absolute;inset:0 0 auto 0;height:6px;
+    background:linear-gradient(90deg,var(--gold),var(--gold-2))}
+  .dayline{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:4px}
+  .daybadge{display:inline-flex;align-items:center;gap:6px;background:var(--green);color:var(--gold-2);
+    font-weight:900;font-size:12.5px;letter-spacing:.04em;padding:6px 11px;border-radius:8px}
+  .kindchip{font-size:11.5px;font-weight:800;color:var(--gold-deep);letter-spacing:.06em;text-align:right}
+  .en{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:27px;line-height:1.08;
+    margin:12px 0 2px;letter-spacing:.01em;color:var(--green)}
+  h1{font-size:21px;line-height:1.24;margin:2px 0 4px;letter-spacing:-.02em;font-weight:900;color:var(--ink)}
+  .sub{font-size:13.5px;color:var(--muted);font-weight:600}
+  .point{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;
+    padding:11px 13px;margin:14px 0 12px}
+  .plabel{font-size:10.5px;font-weight:900;letter-spacing:.12em;color:var(--gold-deep);margin-bottom:5px}
+  .ptext{font-size:14px;line-height:1.55;color:#2B3B33;font-weight:700}
+  .ipas{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+  .ipa{background:#F3EAD3;border:1px solid #E4D3A7;border-radius:9px;padding:5px 8px;line-height:1.25}
+  .ipa b{display:block;font-size:11.5px;font-weight:800;color:var(--ink);letter-spacing:.01em}
+  .ipa span{font-size:12px;color:#7A5A12;font-weight:700;font-variant-numeric:tabular-nums}
+  .big{background:var(--green);color:var(--cream);border-radius:12px;padding:11px 13px;margin:0 0 14px;
+    border:1px solid rgba(212,178,84,.45);font-size:12.5px;line-height:1.5;font-weight:600}
+  .big .bl{display:inline-block;background:var(--gold);color:var(--green);font-weight:900;font-size:10px;
+    letter-spacing:.08em;padding:2px 7px;border-radius:99px;margin-right:6px;vertical-align:1px}
+  .player{background:var(--green-3);border:1px solid rgba(212,178,84,.35);border-radius:16px;padding:15px;color:#fff}
+  .prow{display:flex;align-items:center;gap:13px}
+  .play{flex:0 0 auto;width:62px;height:62px;border-radius:50%;border:none;cursor:pointer;
+    background:linear-gradient(180deg,var(--gold-2),var(--gold));color:var(--green);
+    display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(0,0,0,.35);
+    transition:transform .08s ease}
+  .play:active{transform:scale(.96)}
+  .play svg{width:26px;height:26px;display:block}
+  .pinfo{flex:1;min-width:0}
+  .ptitle{font-size:13.5px;font-weight:800;letter-spacing:.02em;color:#fff}
+  .psub{font-size:11.5px;color:#A9BCCD;margin-top:3px}
+  .bar{margin-top:13px;height:8px;border-radius:99px;background:rgba(255,255,255,.16);position:relative;cursor:pointer}
+  .bar>i{position:absolute;left:0;top:0;bottom:0;width:0%;border-radius:99px;background:var(--gold)}
+  .bar>b{position:absolute;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;
+    background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.4);left:0%}
+  .ptime{display:flex;justify-content:space-between;font-size:11.5px;color:#A9BCCD;margin-top:7px;
+    font-variant-numeric:tabular-nums}
+  .pctrl{display:flex;justify-content:space-between;align-items:center;margin-top:11px;gap:8px}
+  .btn{background:rgba(255,255,255,.1);color:#F3F7FA;border:1px solid rgba(255,255,255,.16);
+    border-radius:10px;padding:8px 11px;font-size:12.5px;font-weight:800;cursor:pointer}
+  .btn:disabled{opacity:.35;cursor:default}
+  .speed{background:rgba(213,178,84,.18);color:var(--gold-2);border:1px solid rgba(213,178,84,.5);
+    border-radius:10px;padding:8px 10px;font-size:12.5px;font-weight:800;cursor:pointer;min-width:58px}
+  .hint{font-size:11.5px;color:#A9BCCD;text-align:center;margin-top:9px;min-height:16px}
+  .nav{display:flex;gap:9px;margin-top:12px}
+  .nav a{flex:1;text-align:center;background:rgba(212,178,84,.1);border:1px solid rgba(212,178,84,.35);
+    color:var(--gold-2);text-decoration:none;border-radius:12px;padding:12px 8px;font-weight:800;font-size:13.5px}
+  .nav a.disabled{opacity:.28;pointer-events:none}
+  .all{margin-top:14px;background:rgba(250,246,236,.06);border:1px solid rgba(212,178,84,.35);
+    border-radius:16px;overflow:hidden}
+  .all summary{cursor:pointer;list-style:none;padding:14px 15px;color:var(--cream);font-weight:800;
+    font-size:13.5px;display:flex;justify-content:space-between;align-items:center}
+  .all summary::-webkit-details-marker{display:none}
+  .all summary:after{content:"▾";color:var(--gold);font-size:14px}
+  .all[open] summary:after{content:"▴"}
+  .dayblock{padding:0 8px 8px}
+  .dayhead{font-size:11px;font-weight:900;letter-spacing:.08em;color:var(--gold);padding:8px 8px 5px}
+  .ulist{display:grid;gap:4px}
+  .uitem{display:flex;align-items:center;gap:9px;width:100%;text-align:left;border:none;cursor:pointer;
+    background:rgba(255,255,255,.05);color:var(--cream);border-radius:10px;padding:9px 10px;font-size:12.5px;
+    line-height:1.35}
+  .uitem.active{background:rgba(212,178,84,.22);border:1px solid rgba(212,178,84,.55)}
+  .uitem .tag{flex:none;font-size:9.5px;font-weight:900;letter-spacing:.04em;padding:2px 6px;border-radius:99px;
+    background:rgba(212,178,84,.2);color:var(--gold-2);min-width:44px;text-align:center}
+  .uitem .un{flex:1;font-weight:700}
+  .uitem .ud{flex:none;font-size:10.5px;color:#A9BCCD;font-weight:700}
+  .footer{text-align:center;font-size:11px;color:rgba(250,246,236,.55);margin-top:14px;line-height:1.7}
+  .footer b{color:var(--gold)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><span class="pill"><span class="dot"></span>TOEIC REAL PICK · 3-SECOND CUT AUDIO</span></div>
+
+  <div class="card">
+    <div class="dayline">
+      <span class="daybadge" id="dayBadge">DAY 01</span>
+      <span class="kindchip" id="kindChip">LC PART 2 · 공식 01</span>
+    </div>
+    <div class="en" id="enTitle">WHO · WHOSE</div>
+    <h1 id="koTitle">Who · Whose</h1>
+    <div class="sub" id="subTitle">사람을 묻는 질문</div>
+
+    <div class="point">
+      <div class="plabel">MAIN POINT · 출제 포인트</div>
+      <div class="ptext" id="pointText">—</div>
+    </div>
+
+    <div class="ipas" id="ipaBox"></div>
+    <div class="big"><span class="bl">3초컷 공식</span><span id="bigText"></span></div>
+
+    <div class="player">
+      <div class="prow">
+        <button class="play" id="playBtn" aria-label="재생/일시정지">
+          <svg id="playIcon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+        <div class="pinfo">
+          <div class="ptitle" id="pTitle">오디오 레슨</div>
+          <div class="psub" id="pSub">원어민 발음 · 3초컷 공식</div>
+        </div>
+      </div>
+      <div class="bar" id="bar"><i id="barFill"></i><b id="barKnob"></b></div>
+      <div class="ptime"><span id="tCur">0:00</span><span id="tDur">0:00</span></div>
+      <div class="pctrl">
+        <button class="btn" id="prevBtn">◀ 이전</button>
+        <button class="speed" id="speedBtn">1.0×</button>
+        <button class="btn" id="nextBtn">다음 ▶</button>
+      </div>
+      <div class="hint" id="hint">▶ 버튼을 눌러 원어민 발음을 들어보세요</div>
+    </div>
+
+    <div class="nav">
+      <a id="linkDay" href="#">이 DAY 목록</a>
+      <a id="linkHome" href="./">전체 목록</a>
+    </div>
+  </div>
+
+  <details class="all" id="allBox">
+    <summary>전체 60개 오디오 목록 (DAY 01–14)</summary>
+    <div id="listBox"></div>
+  </details>
+
+  <div class="footer">
+    <b>@toeic.real.pick</b> · 토익 LC/RC 3초컷 실전 바이블 · PREMIUM EDITION<br>
+    QR을 다시 찍으면 이 페이지가 열립니다. 고객 문의: 카카오톡 채널 1:1 채팅
+  </div>
+</div>
+
+<script src="units.js"></script>
+<script>
+(function(){
+  var UNITS = window.TRP_UNITS || [];
+  var byId = {}; UNITS.forEach(function(u){ byId[u.id] = u; });
+  var order = UNITS.map(function(u){ return u.id; });
+
+  var params = new URLSearchParams(location.search);
+  var uid = params.get("u") || params.get("id") || "";
+  if (!byId[uid]) uid = order[0];
+  var cur = byId[uid];
+
+  var audio = new Audio();
+  audio.preload = "metadata";
+  var speeds = [1.0, 0.85, 0.7], spIdx = 0;
+
+  var $ = function(id){ return document.getElementById(id); };
+  var playIcon = $("playIcon");
+  var PAUSE = '<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>';
+  var PLAY = '<path d="M8 5v14l11-7z"/>';
+
+  function fmt(s){ if (!isFinite(s)) return "0:00"; s = Math.max(0, Math.round(s)); var m = Math.floor(s/60); var r = s%60; return m + ":" + (r<10?"0":"") + r; }
+
+  function render(u){
+    cur = u;
+    $("dayBadge").textContent = "DAY " + (u.day < 10 ? "0" : "") + u.day;
+    $("kindChip").textContent = u.track + (u.kind === "formula" ? " · 공식 " + u.no : " · 필수 어휘");
+    $("enTitle").textContent = u.en;
+    $("koTitle").textContent = u.title;
+    $("subTitle").textContent = u.sub;
+    $("pointText").textContent = u.point;
+    var ipaBox = $("ipaBox"); ipaBox.innerHTML = "";
+    var ipa = u.kind === "vocab" ? u.ipa.slice(0, 10) : u.ipa.slice(0, 5);
+    ipa.forEach(function(p){
+      var d = document.createElement("div"); d.className = "ipa";
+      var b = document.createElement("b"); b.textContent = p[0];
+      var s = document.createElement("span"); s.textContent = p[1];
+      d.appendChild(b); d.appendChild(s); ipaBox.appendChild(d);
+    });
+    $("bigText").textContent = u.big;
+    $("pTitle").textContent = u.kind === "formula" ? ("공식 " + u.no + " · " + u.title) : ("DAY " + u.no + " · 필수 어휘");
+    $("pSub").textContent = u.kind === "formula" ? (u.en + " · 원어민 발음") : "헷갈리는 필수 어휘 5쌍 원어민 발음";
+    audio.pause();
+    audio.src = u.audio;
+    audio.playbackRate = speeds[spIdx];
+    audio.load();
+    $("tCur").textContent = "0:00"; $("tDur").textContent = "0:00";
+    $("barFill").style.width = "0%"; $("barKnob").style.left = "0%";
+    playIcon.innerHTML = PLAY;
+    $("hint").textContent = "▶ 버튼을 눌러 원어민 발음을 들어보세요";
+    // prev/next
+    var i = order.indexOf(u.id);
+    $("prevBtn").disabled = i <= 0;
+    $("nextBtn").disabled = i >= order.length - 1;
+    $("linkDay").href = "#day-" + u.day;
+    document.title = (u.kind === "formula" ? ("공식 " + u.no + " · " + u.title) : ("DAY " + u.no + " 필수 어휘")) + " — TOEIC REAL PICK AUDIO";
+    // list highlight
+    Array.prototype.forEach.call(document.querySelectorAll(".uitem"), function(el){
+      el.classList.toggle("active", el.getAttribute("data-id") === u.id);
+    });
+    if (history.replaceState) history.replaceState(null, "", "?u=" + encodeURIComponent(u.id));
+  }
+
+  function go(delta){
+    var i = order.indexOf(cur.id) + delta;
+    if (i < 0 || i >= order.length) return;
+    render(byId[order[i]]);
+    window.scrollTo({top: 0, behavior: "smooth"});
+  }
+
+  $("playBtn").addEventListener("click", function(){
+    if (audio.paused) {
+      audio.play().then(function(){ $("hint").textContent = "재생 중 — 화면을 끄지 마세요"; }).catch(function(e){
+        $("hint").textContent = "재생할 수 없습니다 — 잠시 후 다시 눌러 주세요";
+      });
+    } else { audio.pause(); }
+  });
+  audio.addEventListener("play", function(){ playIcon.innerHTML = PAUSE; });
+  audio.addEventListener("pause", function(){ playIcon.innerHTML = PLAY; });
+  audio.addEventListener("ended", function(){
+    playIcon.innerHTML = PLAY;
+    var i = order.indexOf(cur.id);
+    if (i < order.length - 1) { $("hint").textContent = "다음 레슨으로 넘어갈까요? ▶ 다음 을 누르세요"; }
+  });
+  audio.addEventListener("loadedmetadata", function(){ $("tDur").textContent = fmt(audio.duration); });
+  audio.addEventListener("timeupdate", function(){
+    $("tCur").textContent = fmt(audio.currentTime);
+    var d = audio.duration; if (!isFinite(d) || d <= 0) return;
+    var p = Math.min(100, audio.currentTime / d * 100);
+    $("barFill").style.width = p + "%"; $("barKnob").style.left = p + "%";
+  });
+  audio.addEventListener("error", function(){
+    $("hint").textContent = "오디오를 불러오지 못했습니다 — 인터넷 연결을 확인해 주세요";
+  });
+  $("bar").addEventListener("click", function(e){
+    var r = this.getBoundingClientRect(); var x = (e.clientX - r.left) / r.width;
+    if (isFinite(audio.duration)) audio.currentTime = Math.max(0, Math.min(1, x)) * audio.duration;
+  });
+  $("speedBtn").addEventListener("click", function(){
+    spIdx = (spIdx + 1) % speeds.length;
+    audio.playbackRate = speeds[spIdx];
+    this.textContent = speeds[spIdx].toFixed(2).replace(/0$/,"").replace(/\.$/,".0") + "×";
+  });
+  $("prevBtn").addEventListener("click", function(){ go(-1); });
+  $("nextBtn").addEventListener("click", function(){ go(1); });
+  $("linkDay").addEventListener("click", function(){
+    $("allBox").open = true;
+    var el = document.getElementById("day-" + cur.day);
+    if (el) el.scrollIntoView({behavior:"smooth", block:"start"});
+  });
+  $("linkHome").addEventListener("click", function(e){
+    e.preventDefault(); $("allBox").open = true; $("allBox").scrollIntoView({behavior:"smooth"});
+  });
+
+  // build list grouped by day
+  var listBox = $("listBox");
+  var days = {}; UNITS.forEach(function(u){ (days[u.day] = days[u.day] || []).push(u); });
+  Object.keys(days).sort(function(a,b){return a-b;}).forEach(function(d){
+    var block = document.createElement("div"); block.className = "dayblock";
+    block.id = "day-" + d;
+    var head = document.createElement("div"); head.className = "dayhead";
+    head.textContent = "DAY " + (d < 10 ? "0" : "") + d + " · " + days[d][0].track;
+    block.appendChild(head);
+    var ul = document.createElement("div"); ul.className = "ulist";
+    days[d].forEach(function(u){
+      var b = document.createElement("button"); b.className = "uitem"; b.setAttribute("data-id", u.id);
+      var tag = document.createElement("span"); tag.className = "tag";
+      tag.textContent = u.kind === "formula" ? ("공식 " + u.no) : "어휘";
+      var nm = document.createElement("span"); nm.className = "un"; nm.textContent = u.title;
+      var dd = document.createElement("span"); dd.className = "ud"; dd.textContent = u.kind === "formula" ? u.en : "5쌍";
+      b.appendChild(tag); b.appendChild(nm); b.appendChild(dd);
+      b.addEventListener("click", function(){
+        render(u); audio.play().then(function(){ window.scrollTo({top:0, behavior:"smooth"}); }).catch(function(){});
+      });
+      ul.appendChild(b);
+    });
+    block.appendChild(ul); listBox.appendChild(block);
+  });
+
+  render(cur);
+  if (params.get("list") === "1") $("allBox").open = true;
+})();
+</script>
+</body>
+</html>
