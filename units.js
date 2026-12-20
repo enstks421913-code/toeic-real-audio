@@ -111,11 +111,11 @@ window.TRP_UNITS = [
   "kind": "vocab",
   "track": "LC PART 2",
   "no": "01",
-  "en": "DAY VOCAB",
+  "en": "VOCAB · 5 PAIRS",
   "title": "DAY 01 필수 어휘",
   "sub": "LC Part 2 · 사람·시간·장소",
-  "point": "사람 · 시간 · 장소 필수 어휘 5쌍",
-  "big": "사람 · 시간 · 장소 필수 어휘 5쌍",
+  "point": "사람 · 시간 · 장소 필수 어휘 5쌍 — LC Part 2 · 사람·시간·장소",
+  "big": "헷갈리는 어휘 5쌍 — IPA로 소리 내고, 예문으로 익힌다",
   "ipa": [
    [
     "personnel",
@@ -271,11 +271,11 @@ window.TRP_UNITS = [
   "kind": "vocab",
   "track": "LC PART 2",
   "no": "02",
-  "en": "DAY VOCAB",
+  "en": "VOCAB · 5 PAIRS",
   "title": "DAY 02 필수 어휘",
   "sub": "LC Part 2 · 이유·선택·Yes/No",
-  "point": "이유 · 선택 · Yes/No 필수 어휘 5쌍",
-  "big": "이유 · 선택 · Yes/No 필수 어휘 5쌍",
+  "point": "이유 · 선택 · Yes/No 필수 어휘 5쌍 — LC Part 2 · 이유·선택·Yes/No",
+  "big": "헷갈리는 어휘 5쌍 — IPA로 소리 내고, 예문으로 익힌다",
   "ipa": [
    [
     "accept",
@@ -431,11 +431,11 @@ window.TRP_UNITS = [
   "kind": "vocab",
   "track": "LC PART 2",
   "no": "03",
-  "en": "DAY VOCAB",
+  "en": "VOCAB · 5 PAIRS",
   "title": "DAY 03 필수 어휘",
   "sub": "LC Part 2 · 제안·수량·방법",
-  "point": "제안 · 수량 · 방법 필수 어휘 5쌍",
-  "big": "제안 · 수량 · 방법 필수 어휘 5쌍",
+  "point": "제안 · 수량 · 방법 필수 어휘 5쌍 — LC Part 2 · 제안·수량·방법",
+  "big": "헷갈리는 어휘 5쌍 — IPA로 소리 내고, 예문으로 익힌다",
   "ipa": [
    [
     "advice",
@@ -591,11 +591,11 @@ window.TRP_UNITS = [
   "kind": "vocab",
   "track": "LC PART 2",
   "no": "04",
-  "en": "DAY VOCAB",
+  "en": "VOCAB · 5 PAIRS",
   "title": "DAY 04 필수 어휘",
   "sub": "LC Part 2 · 부정·확인·간접질문",
-  "point": "부정 · 확인 · 간접질문 필수 어휘 5쌍",
-  "big": "부정 · 확인 · 간접질문 필수 어휘 5쌍",
+  "point": "부정 · 확인 · 간접질문 필수 어휘 5쌍 — LC Part 2 · 부정·확인·간접질문",
+  "big": "헷갈리는 어휘 5쌍 — IPA로 소리 내고, 예문으로 익힌다",
   "ipa": [
    [
     "reminder",
@@ -751,11 +751,11 @@ window.TRP_UNITS = [
   "kind": "vocab",
   "track": "LC PART 3·4",
   "no": "05",
-  "en": "DAY VOCAB",
+  "en": "VOCAB · 5 PAIRS",
   "title": "DAY 05 필수 어휘",
   "sub": "LC Part 3·4 · 패러프레이징·장소",
-  "point": "패러프레이징 · 장소 필수 어휘 5쌍",
-  "big": "패러프레이징 · 장소 필수 어휘 5쌍",
+  "point": "패러프레이징 · 장소 필수 어휘 5쌍 — LC Part 3·4 · 패러프레이징·장소",
+  "big": "헷갈리는 어휘 5쌍 — IPA로 소리 내고, 예문으로 익힌다",
   "ipa": [
    [
     "reschedule",
@@ -911,11 +911,11 @@ window.TRP_UNITS = [
   "kind": "vocab",
   "track": "LC PART 3·4",
   "no": "06",
-  "en": "DAY VOCAB",
+  "en": "VOCAB · 5 PAIRS",
   "title": "DAY 06 필수 어휘",
   "sub": "LC Part 3·4 · 원인·행동·지도",
-  "point": "원인 · 행동 · 지도 필수 어휘 5쌍",
-  "big": "원인 · 행동 · 지도 필수 어휘 5쌍",
+  "point": "원인 · 행동 · 지도 필수 어휘 5쌍 — LC Part 3·4 · 원인·행동·지도",
+  "big": "헷갈리는 어휘 5쌍 — IPA로 소리 내고, 예문으로 익힌다",
   "ipa": [
    [
     "look into",
@@ -1071,11 +1071,11 @@ window.TRP_UNITS = [
   "kind": "vocab",
   "track": "LC PART 3·4",
   "no": "07",
-  "en": "DAY VOCAB",
+  "en": "VOCAB · 5 PAIRS",
   "title": "DAY 07 필수 어휘",
   "sub": "LC Part 3·4 · 표·도표·숫자",
-  "point": "표 · 도표 · 숫자 필수 어휘 5쌍",
-  "big": "표 · 도표 · 숫자 필수 어휘 5쌍",
+  "point": "표 · 도표 · 숫자 필수 어휘 5쌍 — LC Part 3·4 · 표·도표·숫자",
+  "big": "헷갈리는 어휘 5쌍 — IPA로 소리 내고, 예문으로 익힌다",
   "ipa": [
    [
     "increase",
@@ -1231,11 +1231,11 @@ window.TRP_UNITS = [
   "kind": "vocab",
   "track": "LC PART 3·4",
   "no": "08",
-  "en": "DAY VOCAB",
+  "en": "VOCAB · 5 PAIRS",
   "title": "DAY 08 필수 어휘",
   "sub": "LC Part 3·4 · 문제해결·의견·목적",
-  "point": "문제해결 · 의견 · 목적 필수 어휘 5쌍",
-  "big": "문제해결 · 의견 · 목적 필수 어휘 5쌍",
+  "point": "문제해결 · 의견 · 목적 필수 어휘 5쌍 — LC Part 3·4 · 문제해결·의견·목적",
+  "big": "헷갈리는 어휘 5쌍 — IPA로 소리 내고, 예문으로 익힌다",
   "ipa": [
    [
     "repair",
@@ -1426,11 +1426,11 @@ window.TRP_UNITS = [
   "kind": "vocab",
   "track": "RC PART 5·6",
   "no": "09",
-  "en": "DAY VOCAB",
+  "en": "VOCAB · 5 PAIRS",
   "title": "DAY 09 필수 어휘",
   "sub": "RC Part 5·6 · 접속사·시제·태",
-  "point": "접속사 · 시제 · 태 필수 어휘 5쌍",
-  "big": "접속사 · 시제 · 태 필수 어휘 5쌍",
+  "point": "접속사 · 시제 · 태 필수 어휘 5쌍 — RC Part 5·6 · 접속사·시제·태",
+  "big": "헷갈리는 어휘 5쌍 — IPA로 소리 내고, 예문으로 익힌다",
   "ipa": [
    [
     "affect",
@@ -1621,11 +1621,11 @@ window.TRP_UNITS = [
   "kind": "vocab",
   "track": "RC PART 5·6",
   "no": "10",
-  "en": "DAY VOCAB",
+  "en": "VOCAB · 5 PAIRS",
   "title": "DAY 10 필수 어휘",
   "sub": "RC Part 5·6 · 품사·형용사·부사·동명사",
-  "point": "품사 · 형용사 · 부사 · 동명사 필수 어휘 5쌍",
-  "big": "품사 · 형용사 · 부사 · 동명사 필수 어휘 5쌍",
+  "point": "품사 · 형용사 · 부사 · 동명사 필수 어휘 5쌍 — RC Part 5·6 · 품사·형용사·부사·동명사",
+  "big": "헷갈리는 어휘 5쌍 — IPA로 소리 내고, 예문으로 익힌다",
   "ipa": [
    [
     "economic",
@@ -1781,11 +1781,11 @@ window.TRP_UNITS = [
   "kind": "vocab",
   "track": "RC PART 5·6",
   "no": "11",
-  "en": "DAY VOCAB",
+  "en": "VOCAB · 5 PAIRS",
   "title": "DAY 11 필수 어휘",
   "sub": "RC Part 5·6 · 문장삽입·지시어·관계사",
-  "point": "문장삽입 · 지시어 · 관계사 필수 어휘 5쌍",
-  "big": "문장삽입 · 지시어 · 관계사 필수 어휘 5쌍",
+  "point": "문장삽입 · 지시어 · 관계사 필수 어휘 5쌍 — RC Part 5·6 · 문장삽입·지시어·관계사",
+  "big": "헷갈리는 어휘 5쌍 — IPA로 소리 내고, 예문으로 익힌다",
   "ipa": [
    [
     "beside",
@@ -1941,11 +1941,11 @@ window.TRP_UNITS = [
   "kind": "vocab",
   "track": "RC PART 5·6",
   "no": "12",
-  "en": "DAY VOCAB",
+  "en": "VOCAB · 5 PAIRS",
   "title": "DAY 12 필수 어휘",
   "sub": "RC Part 5·6 · 상관접속사·부정대명사·전치사",
-  "point": "상관접속사 · 부정대명사 · 전치사 필수 어휘 5쌍",
-  "big": "상관접속사 · 부정대명사 · 전치사 필수 어휘 5쌍",
+  "point": "상관접속사 · 부정대명사 · 전치사 필수 어휘 5쌍 — RC Part 5·6 · 상관접속사·부정대명사·전치사",
+  "big": "헷갈리는 어휘 5쌍 — IPA로 소리 내고, 예문으로 익힌다",
   "ipa": [
    [
     "other",
@@ -2136,11 +2136,11 @@ window.TRP_UNITS = [
   "kind": "vocab",
   "track": "RC PART 7",
   "no": "13",
-  "en": "DAY VOCAB",
+  "en": "VOCAB · 5 PAIRS",
   "title": "DAY 13 필수 어휘",
   "sub": "RC Part 7 · 주제·세부·추론·NOT",
-  "point": "주제 · 세부 · 추론 · NOT 필수 어휘 5쌍",
-  "big": "주제 · 세부 · 추론 · NOT 필수 어휘 5쌍",
+  "point": "주제 · 세부 · 추론 · NOT 필수 어휘 5쌍 — RC Part 7 · 주제·세부·추론·NOT",
+  "big": "헷갈리는 어휘 5쌍 — IPA로 소리 내고, 예문으로 익힌다",
   "ipa": [
    [
     "infer",
@@ -2331,11 +2331,11 @@ window.TRP_UNITS = [
   "kind": "vocab",
   "track": "RC PART 7",
   "no": "14",
-  "en": "DAY VOCAB",
+  "en": "VOCAB · 5 PAIRS",
   "title": "DAY 14 필수 어휘",
   "sub": "RC Part 7 · 문맥어휘·이중지문·문자",
-  "point": "문맥어휘 · 이중지문 · 문자 필수 어휘 5쌍",
-  "big": "문맥어휘 · 이중지문 · 문자 필수 어휘 5쌍",
+  "point": "문맥어휘 · 이중지문 · 문자 필수 어휘 5쌍 — RC Part 7 · 문맥어휘·이중지문·문자",
+  "big": "헷갈리는 어휘 5쌍 — IPA로 소리 내고, 예문으로 익힌다",
   "ipa": [
    [
     "revenue",

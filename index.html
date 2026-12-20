@@ -120,7 +120,7 @@
     </div>
 
     <div class="ipas" id="ipaBox"></div>
-    <div class="big"><span class="bl">3초컷 공식</span><span id="bigText"></span></div>
+    <div class="big"><span class="bl" id="bigLabel">3초컷 공식</span><span id="bigText"></span></div>
 
     <div class="player">
       <div class="prow">
@@ -185,7 +185,7 @@
   function render(u){
     cur = u;
     $("dayBadge").textContent = "DAY " + (u.day < 10 ? "0" : "") + u.day;
-    $("kindChip").textContent = u.track + (u.kind === "formula" ? " · 공식 " + u.no : " · 필수 어휘");
+    $("kindChip").textContent = u.track + (u.kind === "formula" ? " · 공식 " + u.no : " · 필수 어휘 5쌍");
     $("enTitle").textContent = u.en;
     $("koTitle").textContent = u.title;
     $("subTitle").textContent = u.sub;
@@ -199,6 +199,7 @@
       d.appendChild(b); d.appendChild(s); ipaBox.appendChild(d);
     });
     $("bigText").textContent = u.big;
+    $("bigLabel").textContent = u.kind === "formula" ? "3초컷 공식" : "오늘의 어휘";
     $("pTitle").textContent = u.kind === "formula" ? ("공식 " + u.no + " · " + u.title) : ("DAY " + u.no + " · 필수 어휘");
     $("pSub").textContent = u.kind === "formula" ? (u.en + " · 원어민 발음") : "헷갈리는 필수 어휘 5쌍 원어민 발음";
     audio.pause();
